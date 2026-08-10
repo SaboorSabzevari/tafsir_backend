@@ -1,0 +1,185 @@
+[
+  {
+    "file": "bundle_1.mp3",
+    "surahs": [
+      {
+        "number": 78,
+        "startTime": 0
+      },
+      {
+        "number": 79,
+        "startTime": 45
+      },
+      {
+        "number": 80,
+        "startTime": 90
+      },
+      {
+        "number": 81,
+        "startTime": 135
+      },
+      {
+        "number": 82,
+        "startTime": 180
+      },
+      {
+        "number": 83,
+        "startTime": 225
+      }
+    ]
+  },
+  {
+    "file": "bundle_2.mp3",
+    "surahs": [
+      {
+        "number": 84,
+        "startTime": 0
+      },
+      {
+        "number": 85,
+        "startTime": 45
+      },
+      {
+        "number": 86,
+        "startTime": 90
+      },
+      {
+        "number": 87,
+        "startTime": 135
+      },
+      {
+        "number": 88,
+        "startTime": 180
+      },
+      {
+        "number": 89,
+        "startTime": 225
+      }
+    ]
+  },
+  {
+    "file": "bundle_3.mp3",
+    "surahs": [
+      {
+        "number": 90,
+        "startTime": 0
+      },
+      {
+        "number": 91,
+        "startTime": 52
+      },
+      {
+        "number": 92,
+        "startTime": 104
+      },
+      {
+        "number": 93,
+        "startTime": 157
+      },
+      {
+        "number": 94,
+        "startTime": 207
+      }
+    ]
+  },
+  {
+    "file": "bundle_4.mp3",
+    "surahs": [
+      {
+        "number": 95,
+        "startTime": 0
+      },
+      {
+        "number": 96,
+        "startTime": 44
+      },
+      {
+        "number": 97,
+        "startTime": 103
+      },
+      {
+        "number": 98,
+        "startTime": 135
+      },
+      {
+        "number": 99,
+        "startTime": 180
+      }
+    ]
+  },
+  {
+    "file": "bundle_5.mp3",
+    "surahs": [
+      {
+        "number": 100,
+        "startTime": 0
+      },
+      {
+        "number": 101,
+        "startTime": 41
+      },
+      {
+        "number": 102,
+        "startTime": 82
+      },
+      {
+        "number": 103,
+        "startTime": 115
+      },
+      {
+        "number": 104,
+        "startTime": 133
+      }
+    ]
+  },
+  {
+    "file": "bundle_6.mp3",
+    "surahs": [
+      {
+        "number": 105,
+        "startTime": 0
+      },
+      {
+        "number": 106,
+        "startTime": 28
+      },
+      {
+        "number": 107,
+        "startTime": 52
+      },
+      {
+        "number": 108,
+        "startTime": 86
+      },
+      {
+        "number": 109,
+        "startTime": 107
+      }
+    ]
+  },
+  {
+    "file": "bundle_7.mp3",
+    "surahs": [
+      {
+        "number": 110,
+        "startTime": 0
+      },
+      {
+        "number": 111,
+        "startTime": 4
+      },
+      {
+        "number": 112,
+        "startTime": 10
+      },
+      {
+        "number": 113,
+        "startTime": 16
+      },
+      {
+        "number": 114,
+        "startTime": 21
+      }
+    ]
+  }
+]

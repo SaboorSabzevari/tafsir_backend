@@ -1,0 +1,19 @@
+{
+  "name": "tafsir-quran-backend",
+  "version": "1.0.0",
+  "description": "بک‌اند اپلیکیشن تفسیر قرآن‌کریم",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "morgan": "^1.11.0",
+    "music-metadata": "^11.14.0"
+  }
+}

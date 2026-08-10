@@ -1,0 +1,20 @@
+{
+  "episodes": [
+    {
+      "file": "011.mp3",
+      "title": "تفسیر سوره کهف - جلسه اول: اصحاب کهف",
+      "description": "بررسی داستان اصحاب کهف و درس‌های آن برای زندگی امروز.",
+      "versesRange": { "from": 1, "to": 44 },
+      "youtubeVideoId": "j-CVr8hiBjY",
+      "publishDate": "1403/06/01"
+    },
+    {
+      "file": "02.mp3",
+      "title": "تفسیر سوره کهف - جلسه دوم: موسی و خضر",
+      "description": "داستان همراهی حضرت موسی و خضر (ع) و حکمت‌های نهفته در آن.",
+      "versesRange": { "from": 45, "to": 110 },
+      "youtubeVideoId": "https://youtu.be/j-CVr8hiBjY",
+      "publishDate": "1403/06/08"
+    }
+  ]
+}
